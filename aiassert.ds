@@ -1,11 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<testcase  name= '' description='' author='' version=''>
-<dpl filename='' exectype='runstepbystep' errorhandling='' type='HashDPL' locale=''/>
-<fallback useFallback='true'/>
-<shadowDOM useShadowDOM='true'/>
-<step action='' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0'>
-  <dialect type='sahi'>
-   <accessor type='' value='' selected='true'/>
-</dialect>
-</step>
-</testcase>
+  <testcase name='' description='script generated from Web Designer' author='sachin.panjipallaganapayya@external.stellantis.com' version='webDesigner'>
+    <dpl filename='' exectype='runstepbystep' errorhandling='' type='HashDPL' locale='en_US'></dpl>
+    <fallback useFallback='true'></fallback>
+    <shadowDOM useShadowDOM='true'></shadowDOM>
+    <step action='navigateTo' value='"https://practicetestautomation.com/practice-test-login/"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='e557bac0-7c3e-4724-b723-ac524268f5d5' uiType='base'>
+      <dialect type='sahi'></dialect>
+    </step>
+    <step action='store' value='takeHtmlSnapshot' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='6394c555-17a6-4935-954b-54717bca7f3a' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='unknown' value='testsc' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='aiAssertion' value='testsc' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='671f729d-3bfa-4fac-927a-9950a1664baa' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='unknown' value='"Verify Test Login is present"' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+  </testcase>
