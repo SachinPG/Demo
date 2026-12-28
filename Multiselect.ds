@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+  <testcase name='' description='script generated from Web Designer' author='sachin.panjipallaganapayya@external.stellantis.com' version='webDesigner'>
+    <dpl filename='' exectype='runstepbystep' errorhandling='' type='HashDPL' locale='en_US'></dpl>
+    <fallback useFallback='true'></fallback>
+    <shadowDOM useShadowDOM='true'></shadowDOM>
+    <step action='include' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='fa7e6f88-b60b-4c8d-b067-15df0b63c721' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='filePath' value='"{ds}/login.ds"' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='setValue' value='"RXWIN"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='cdc8efdd-d138-480d-a94f-819e94c36142' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="Search-dropdown-v3-input"]&apos;)' selected='true' fallback='true'></accessor>
+        <accessor type='AttrClass' value='textbox("nv-autocomplete-input sn-search-field uwa-autocomplete")' selected='false' fallback='true'></accessor>
+        <accessor type='Id' value='textbox("Search-dropdown-v3-input")' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="sn-search-field uwa-autocomplete nv-autocomplete-input"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div[2]/div[5]/div/div[2]/div/form/div[2]/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;Search-dropdown-v3-input&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;Search-dropdown-v3-input&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='textbox({&apos;type&apos;:&apos;text&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="input_ctn_search ctn_search search_css_temp v3"] &gt; div[class="input_search_div searchProto"] &gt; form[class="sn-search-field uwa-autocomplete nv-autocomplete"] &gt; div[class="sn-search-field uwa-autocomplete nv-autocomplete-searchbox"] &gt; input[class="sn-search-field uwa-autocomplete nv-autocomplete-input"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#Search-dropdown-v3-input&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='a0a60eca-b721-4a01-87f9-e4a50419ba55' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='div("fonticon fonticon-search run_btn_search").xy(0.55, 0.45 )' selected='true' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="run_btn_search fonticon fonticon-search"]&apos;).xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div[2]/div[5]/div/div[2]/div[2]/div[2]/div&apos;).xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;global_ctn_search&apos;)/div[@class=&apos;input_ctn_search ctn_search search_css_temp v3&apos;]/div[@class=&apos;right_search&apos;]/div[@class=&apos;run_ctn_search ctn_search&apos;]/div[@class=&apos;run_btn_search fonticon fonticon-search&apos;]").xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='div(0, _in(div({&apos;title&apos;:&apos;Search&apos;}))).xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//div[@id=&apos;global_ctn_search&apos;]/div[2]/div[2]/div[2]/div").xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='div({&apos;data-rec-id&apos;:&apos;run_btn_search&apos;}).xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="global_ctn_search topbar-search"] &gt; div[class="input_ctn_search ctn_search search_css_temp v3"] &gt; div[class="right_search"] &gt; div[class="run_ctn_search ctn_search"] &gt; div[class="run_btn_search fonticon fonticon-search"]&apos;).xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#global_ctn_search &gt; .input_ctn_search.ctn_search.search_css_temp.v3 &gt; .right_search &gt; .run_ctn_search.ctn_search &gt; .run_btn_search.fonticon.fonticon-search&apos;).xy(0.55, 0.45 )' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='wait' value='5000' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='ac740608-726d-45d9-a886-f7f570cbc555' uiType='base'>
+      <dialect type='sahi'></dialect>
+    </step>
+    <step action='click' value='"CTRL"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='fe5f0bfd-7c46-4552-bd21-fa53012442f0' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='unknown' value='div("wux-controls-responsivetileview-maincontent", _near(span("REQ-STLAQA-00009049")))' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='"CTRL"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='a07203a7-0fda-42a7-85d4-36d29bbee159' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='unknown' value='div("wux-controls-responsivetileview-maincontent", _near(span("REQ-STLAQA-00009041")))' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='"CTRL"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='c32f951f-f22c-4aec-b149-75967e173a9a' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='unknown' value='div("wux-controls-responsivetileview-maincontent", _near(span("REQ-STLAQA-00009052")))' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='takeHtmlSnapshot' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='9c957b2b-3daa-491e-9ae5-989c443abac5' uiType='base'>
+      <dialect type='sahi'></dialect>
+    </step>
+  </testcase>
