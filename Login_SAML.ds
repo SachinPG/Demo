@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+  <testcase name='' description='script generated from Web Designer' author='ajit.sandbhor@stellantis.com' version='webDesigner'>
+    <dpl filename='' exectype='runstepbystep' errorhandling='' type='HashDPL' locale='en_US'></dpl>
+    <fallback useFallback='true'></fallback>
+    <shadowDOM useShadowDOM='true'></shadowDOM>
+    <step action='navigateTo' value='"https://oi000551464-eu1.iam.3dexperience.3ds.com/login?serverId=FRONT_1_8089&amp;service=https%3A//oi000551464-eu1-ifwe.3dexperience.3ds.com/"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='ade9b1a5-a4f5-41a0-90c8-41dd9e233b61' uiType='base'>
+      <dialect type='sahi'></dialect>
+    </step>
+    <step action='setValue' value='"ajit.sandbhor@external.stellantis.com"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='057a505a-f906-4006-bdf9-6e3b3d356f48' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='textbox("focus form-control form-control form-control-root form-control-root hover uwa-input uwa-input-root uwa-input-text uwa-text uwa-text-root uwa-text-text valid")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='textbox("username")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrName' value='textbox("username")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='textbox({&apos;type&apos;:&apos;text&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="username"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathName' value='byXPath(&apos;//*[@name="username"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="form-control form-control-root  uwa-text uwa-text-root uwa-input uwa-input-root form-control form-control-root  uwa-text-text uwa-input-text focus hover valid"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/div/div[2]/div/div[2]/form/fieldset/div[3]/label/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;username&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;username&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[class="form-control form-control-root  uwa-text uwa-text-root uwa-input uwa-input-root form-control form-control-root  uwa-text-text uwa-input-text focus hover valid"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#username&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[name="username"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='7def7eb3-bd69-4885-878d-16c80fa87dc2' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='submit("active focus hover uwa-input uwa-input-root uwa-input-submit uwa-submit uwa-submit-root uwa-submit-submit")' selected='true' fallback='true'></accessor>
+        <accessor type='AttrValue' value='submit("Continue")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='submit({&apos;tabindex&apos;:&apos;0&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="uwa-submit uwa-submit-root uwa-input uwa-input-root  uwa-submit-submit uwa-input-submit hover active focus"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/div/div[2]/div/div[2]/form/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;main-content&apos;)/div[@class=&apos;simple-panel simple-login-panel&apos;]/div[@class=&apos;simple-panel-container-content&apos;]/div[@class=&apos;simple-panel-main&apos;]/form[@class=&apos;uwa-input-form login-form&apos;]/div[@class=&apos;commands&apos;]/input[@class=&apos;uwa-submit uwa-submit-root uwa-input uwa-input-root  uwa-submit-submit uwa-input-submit hover active focus&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//div[@id=&apos;main-content&apos;]/div[2]/div[1]/div[2]/form/div/input")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="simple-panel-container-content"] &gt; div[class="simple-panel-main"] &gt; form[class="uwa-input-form login-form"] &gt; div[class="commands"] &gt; input[class="uwa-submit uwa-submit-root uwa-input uwa-input-root  uwa-submit-submit uwa-input-submit hover active focus"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;.simple-panel-container-content &gt; .simple-panel-main &gt; .uwa-input-form.login-form &gt; .commands &gt; .uwa-submit.uwa-submit-root.uwa-input.uwa-input-root.uwa-submit-submit.uwa-input-submit.hover.active.focus&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[value="Continue"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='navigateTo' value='"https://login.microsoftonline.com/d852d5cd-724c-4128-8812-ffa5db3f8507/saml2?SAMLRequest=nVJNS8NAEP0rYe9pklpDGZpASUGitpRahHpbkqlGNrtxZ2Kaf%2B82rVBQe%2FC0MPvevA9mRrJWDcxbftMb%2FGiR2HtGS5XRiRiPQuHli0S8LjFD7N%2FvqXsg%2Fbmq%2FLtpv7PljrUDELWYa2Kp2XHCcexHoR9NtlEI0S1M4tHNNH4R3qFWmmDQS0RrNRhJFYGWNRJwAU%2Fz5SM4SWisYVMYJdLZEQ2DgL3gX6dLIrTsAoi0KvdYNs0suNhzWtrAyhHzxdqoqui9uVKmyyxKxkSwbVEE37hzK1gOHWVGMx747OxylCknvMH9f3xehRVQHFe78do9nbHl2hWEhbO0tVJTYyyfE%2F7mJz39%2FRkk%2BHkB6Rc%3D&amp;RelayState=LHsXQZLFgjLjaiX3pRLbwfr506zddh&amp;sso_reload=true"' type='web' desc='' isThinkTime='false' isCommented='true' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='840963ae-8755-4c9b-80d4-d5a8bb7e3e2c' uiType='base'>
+      <dialect type='sahi'></dialect>
+    </step>
+    <step action='setValue' value='"ajit.sandbhor@external.stellantis.com"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='114fd3e0-585a-4700-99b4-848afb4fc623' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='emailbox("ext-input ext-text-box form-control input ltr_override text-box")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='emailbox("i0116")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrName' value='emailbox("loginfmt")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='emailbox({&apos;type&apos;:&apos;email&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="i0116"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathName' value='byXPath(&apos;//*[@name="loginfmt"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="form-control ltr_override input ext-input text-box ext-text-box"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[3]/div/div/div/div[2]/div[2]/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;i0116&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;i0116&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="row"] &gt; div[class="form-group col-md-24"] &gt; div[class="placeholderContainer"] &gt; input[class="form-control ltr_override input ext-input text-box ext-text-box"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#i0116&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[name="loginfmt"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='9c32b980-0625-428f-8608-db35aada95c8' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='submit("button button_primary ext-button ext-primary high-contrast-overrides primary win-button")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='submit("idSIButton9")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrValue' value='submit("Next")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='submit({&apos;type&apos;:&apos;submit&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="idSIButton9"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[3]/div/div/div/div[4]/div/div/div/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;idSIButton9&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;idSIButton9&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="col-xs-24 no-padding-left-right button-container button-field-container ext-button-field-container"] &gt; div[class="inline-block button-item ext-button-item"] &gt; input[class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#idSIButton9&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[value="Next"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='setValue' value='"NikonLumix26"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='74dbe697-2420-4855-8d7e-94d2631cd625' uiType='base' isHidden='true'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='password("ext-input ext-show-reveal-password ext-text-box form-control input show-reveal-password text-box")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='password("i0118")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrName' value='password("passwd")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='password({&apos;tabindex&apos;:&apos;0&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="i0118"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathName' value='byXPath(&apos;//*[@name="passwd"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="form-control input ext-input text-box ext-text-box show-reveal-password ext-show-reveal-password"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[3]/div/div[2]/div/div[3]/div/div[2]/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;i0118&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;i0118&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="row"] &gt; div[class="form-group col-md-24"] &gt; div[class="placeholderContainer"] &gt; input[class="form-control input ext-input text-box ext-text-box show-reveal-password ext-show-reveal-password"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#i0118&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[name="passwd"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='9848acfe-e284-4eae-9ac0-089151ddff5a' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='submit("button button_primary ext-button ext-primary high-contrast-overrides primary win-button")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='submit("idSIButton9")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrValue' value='submit("Sign in")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='submit({&apos;type&apos;:&apos;submit&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="idSIButton9"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[3]/div/div[2]/div/div[5]/div/div/div/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;idSIButton9&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;idSIButton9&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="col-xs-24 no-padding-left-right button-container button-field-container ext-button-field-container"] &gt; div[class="inline-block button-item ext-button-item"] &gt; input[class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#idSIButton9&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[value="Sign in"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='14c01cc3-cdd0-4237-9ee9-ffedb45a5c58' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='Id' value='link("signInAnotherWay")' selected='true' fallback='true'></accessor>
+        <accessor type='AttrHref' value='link("#")' selected='false' fallback='true'></accessor>
+        <accessor type='unknown' value='link(["I can&apos;t use my Microsoft Authentica"])' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='link(0, _in(div("idDiv_SAOTCS_HavingTrouble")))' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='link(0, _in(div({&apos;id&apos;:&apos;idDiv_SAOTCS_HavingTrouble&apos;})))' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='link({&apos;aria-describedby&apos;:&apos;idDiv_SAOTCAS_Title idDiv_SAOTCAS_Description&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="signInAnotherWay"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[6]/div/div[2]/div/div/div/a&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;signInAnotherWay&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//a[@id=&apos;signInAnotherWay&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#signInAnotherWay&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;a[href="#"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='a6732d1d-0c01-4066-a296-bb32a51c7239' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='XPathText' value='byXPath(&apos;//*[text()="Use a verification code"]&apos;).xy(0.31, 0.35 )' selected='true' fallback='true'></accessor>
+        <accessor type='Text' value='div("Use a verification code[4]").xy(0.31, 0.35 )' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='div(13, _in(div("idDiv_SAOTCS_Proofs"))).xy(0.31, 0.35 )' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='div(13, _in(div({&apos;id&apos;:&apos;idDiv_SAOTCS_Proofs&apos;}))).xy(0.31, 0.35 )' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[2]/div/div[2]/div/div/div[2]/div&apos;).xy(0.31, 0.35 )' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//div[@id=&apos;idDiv_SAOTCS_Proofs&apos;]/div[2]/div/div/div[2]/div").xy(0.31, 0.35 )' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='serviceSuite' value='"{ds}/get_otp.js"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='da90fa1a-adbe-4bf1-96ab-e46889532bbf' uiType='base'>
+      <dialect type='sahi'></dialect>
+    </step>
+    <step action='retrieve' value='"OTPVAL"' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='4b89438b-c735-4606-a6ca-4f8e960ae8e8' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='unknown' value='passOTP' selected='true' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='setValue' value='passOTP' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='d01aee29-b8a2-4b90-9f84-49a4c64619bf' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='telephonebox("form-control")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='telephonebox("idTxtBx_SAOTCC_OTC")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrName' value='telephonebox("otc")' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='telephonebox(0, _in(div("idDiv_SAOTCC_OTC")))' selected='false' fallback='true'></accessor>
+        <accessor type='Parent' value='telephonebox(0, _in(div({&apos;id&apos;:&apos;idDiv_SAOTCC_OTC&apos;})))' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='telephonebox({&apos;type&apos;:&apos;tel&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="idTxtBx_SAOTCC_OTC"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathName' value='byXPath(&apos;//*[@name="otc"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="form-control"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[3]/div/div[3]/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;idTxtBx_SAOTCC_OTC&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;idTxtBx_SAOTCC_OTC&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="text-block-body"] &gt; div[class="form-group"] &gt; div[class="textbox form-group"] &gt; div[class="placeholderContainer"] &gt; input[class="form-control"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#idTxtBx_SAOTCC_OTC&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[name="otc"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='54dc58b0-808e-4210-8072-c8ea6bc8e6cd' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='submit("button button_primary ext-button ext-primary high-contrast-overrides primary win-button")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='submit("idSubmit_SAOTCC_Continue")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrValue' value='submit("Verify")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='submit({&apos;type&apos;:&apos;submit&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="idSubmit_SAOTCC_Continue"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[6]/div/div/div/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;idSubmit_SAOTCC_Continue&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;idSubmit_SAOTCC_Continue&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="col-xs-24 no-padding-left-right button-container no-margin-bottom button-field-container ext-button-field-container"] &gt; div[class="inline-block button-item ext-button-item"] &gt; input[class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#idSubmit_SAOTCC_Continue&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[value="Verify"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='9b4a9b63-9100-498e-8ea9-3ffe5adafb27' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='button("button button-secondary ext-button ext-secondary secondary win-button")' selected='true' fallback='true'></accessor>
+        <accessor type='Id' value='button("idBtn_Back")' selected='false' fallback='true'></accessor>
+        <accessor type='AttrValue' value='button("No")' selected='false' fallback='true'></accessor>
+        <accessor type='Attribute' value='button({&apos;type&apos;:&apos;button&apos;})' selected='false' fallback='true'></accessor>
+        <accessor type='XPathId' value='byXPath(&apos;//*[@id="idBtn_Back"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="win-button button-secondary button ext-button secondary ext-secondary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div/form/div/div/div[2]/div/div/div/div/div/div/div[3]/div/div[2]/div/div[3]/div[2]/div/div/div/input&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("id(&apos;idBtn_Back&apos;)")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath("//input[@id=&apos;idBtn_Back&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="col-xs-24 no-padding-left-right button-container button-field-container ext-button-field-container"] &gt; div[class="inline-block button-item ext-button-item"] &gt; input[class="win-button button-secondary button ext-button secondary ext-secondary"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;#idBtn_Back&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;input[value="No"]&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+    <step action='click' value='' type='web' desc='' isThinkTime='false' isCommented='false' sequence='0' hasBreakPoint='false' indentLevel='0' isVisible='true' parentId='' uid='7741e08d-4908-4021-8fa9-54d58c968a94' uiType='base'>
+      <dialect type='sahi'>
+        <accessor type='AttrClass' value='paragraph("refuse")' selected='true' fallback='true'></accessor>
+        <accessor type='unknown' value='paragraph(["Continue with only necessary cookie"])' selected='false' fallback='true'></accessor>
+        <accessor type='XPathClass' value='byXPath(&apos;//*[@class="refuse"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='XPathText' value='byXPath(&apos;//*[text()="Continue with only necessary cookies"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='AbsoluteXPath' value='byXPath(&apos;/html/body/div[9]/div/div/div/div/p&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='RelativeXPath' value='byXPath("/html[@class=&apos; chrome chrome151 win64 no-touch&apos;]/body[@class=&apos;modal-open ifwe&apos;]/div[@class=&apos;gdpr-modal read modal modal-root&apos;]/div[@class=&apos;modal-wrap&apos;]/div[@class=&apos;modal-content&apos;]/div[@class=&apos;modal-header&apos;]/div[@class=&apos;title&apos;]/p[@class=&apos;refuse&apos;]")' selected='false' fallback='true'></accessor>
+        <accessor type='XPath' value='byXPath(&apos;//div[9]/div/div/div[1]/div/p&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;div[class="modal-wrap"] &gt; div[class="modal-content"] &gt; div[class="modal-header"] &gt; div[class="title"] &gt; p[class="refuse"]&apos;)' selected='false' fallback='true'></accessor>
+        <accessor type='JQuery' value='byJQuery(&apos;.modal-wrap &gt; .modal-content &gt; .modal-header &gt; .title &gt; .refuse&apos;)' selected='false' fallback='true'></accessor>
+      </dialect>
+    </step>
+  </testcase>
